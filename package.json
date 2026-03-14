@@ -1,0 +1,12 @@
+{
+  "name": "fuel-eu-compliance-platform",
+  "version": "1.0.0",
+  "description": "FuelEU Maritime Compliance Platform — Full Stack",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test": "cd backend && npm test",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install"
+  }
+}
